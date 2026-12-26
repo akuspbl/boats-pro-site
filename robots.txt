@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://akuspbl.github.io/boats-pro-site/sitemap.xml
+Host: akuspbl.github.io
